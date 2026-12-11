@@ -1,0 +1,60 @@
+<!-- DESENVOLVIDO POR: THALLYTA YZABELLE -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Lumina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h5>Desenvolvido por: Thallyta Yzabelle</h5>
+        <h1>Lumina</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="blog.html">Blog</a>
+            <a href="equipe.html">Equipe</a>
+        </nav>
+    </header>
+
+    <section class="blog">
+        <h2>Dicas e Inspirações</h2>
+
+        <div class="container-blog">
+
+            <div class="post" onclick="abrirPost(this)">
+                <img src="img/sala-minimalista.jpeg">
+                <h3>Uso da madeira na decoração</h3>
+                <p>Ambientes mais aconchegantes e sofisticados.</p>
+                <small>Publicado em 2026</small>
+            </div>
+
+            <div class="post" onclick="abrirPost(this)">
+                <img src="img/cozinha-minimalista.jpeg"> 
+                <h3>Iluminação natural</h3>
+                <p>Valorizar a luz natural é essencial para criar ambientes mais leves e econômicos.</p>
+                <small>Publicado em 2026</small>
+            </div>
+
+            <div class="post" onclick="abrirPost(this)">
+                <img src="img/quarto-minimalista.jpeg">
+                <h3>Cores neutras</h3>
+                <p>Tons como branco, cinza e bege transmitem elegância e ampliam os espaços.</p>
+                <small>Publicado em 2026</small>
+            </div>
+
+            </div>
+            </section>
+
+            <!-- MODAL -->
+            <div id="modalPost" onclick="fecharPost()">
+                <div id="conteudoPost"></div>
+            </div>
+
+            <script src="script.js"></script>
+
+        </body>
+        </html>
