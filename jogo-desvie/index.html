@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DESVIE! 2.0</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ 
+<main class="game-container">
+ 
+    <header class="game-header">
+        <h1>DESVIE!</h1>
+        <p>Sobreviva. Evolua. Supere seus limites.</p>
+    </header>
+ 
+    <section class="game-info">
+ 
+        <div class="info-card">
+            <span>PONTUAÇÃO</span>
+            <strong id="score">0</strong>
+        </div>
+ 
+        <div class="info-card">
+            <span>RECORDE</span>
+            <strong id="record">0</strong>
+        </div>
+ 
+        <div class="info-card">
+            <span>FASE</span>
+            <strong id="phase">1</strong>
+        </div>
+ 
+    </section>
+ 
+    <div class="power-status" id="powerStatus">
+        🛡️ ESCUDO: DESATIVADO
+    </div>
+ 
+    <div class="game-area">
+ 
+        <canvas id="canvas" width="380" height="500"></canvas>
+ 
+        <div class="game-overlay" id="overlay">
+ 
+            <div class="game-logo">DESVIE!</div>
+ 
+            <h2 id="message">Prepare-se!</h2>
+ 
+            <p id="description">
+                Desvie dos obstáculos, colete escudos
+                e alcance a maior pontuação.
+            </p>
+ 
+            <div class="instructions">
+                <span>← &nbsp; →</span>
+                <small>Use as setas para movimentar</small>
+            </div>
+ 
+            <button id="startBtn">COMEÇAR JOGO</button>
+ 
+        </div>
+ 
+        <div class="phase-alert" id="phaseAlert">
+            FASE 2
+        </div>
+ 
+    </div>
+ 
+    <section class="game-buttons">
+ 
+        <button id="pauseBtn" disabled>❚❚ PAUSAR</button>
+ 
+        <button id="soundBtn">🔊 SOM LIGADO</button>
+ 
+    </section>
+ 
+    <div class="mobile-controls">
+        <button id="leftBtn">◀</button>
+        <button id="rightBtn">▶</button>
+    </div>
+ 
+    <p class="game-tip">
+        Desvie dos obstáculos e colete os escudos!
+    </p>
+ 
+</main>
+ 
+<script src="script.js"></script>
+ 
+</body>
+</html>
