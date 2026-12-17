@@ -1,36 +1,25 @@
-Olá! 👋 Seja bem-vindo(a) ao meu GitHub!
+Olá! Eu sou a Thallyta 👋
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e estou em constante aprendizado na área de tecnologia.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
-Atualmente, estou direcionando meus estudos para Análise de Dados, desenvolvendo conhecimentos em programação, banco de dados e ferramentas de análise.
+💻 Tenho interesse em desenvolvimento de software, banco de dados e tecnologia. Estou sempre buscando aprimorar meus conhecimentos por meio de estudos e projetos práticos.
 
-💻 Conhecimentos
+🛠️ Tecnologias e ferramentas
 
-- HTML, CSS e JavaScript
-- PHP
-- Java
-- Python
-- SQL e MySQL
-- Git e GitHub
+- Linguagens: Java, Python, JavaScript e PHP.
+- Desenvolvimento Web: HTML e CSS.
+- Banco de Dados: MySQL e SQL.
+- Ferramentas: Git e GitHub.
 
-📚 Atualmente estudando
+📂 Projetos
 
-- Análise de Dados
-- Excel
-- Banco de Dados
-- Programação e desenvolvimento de sistemas
-- Cibersegurança
-
-🚀 Projetos
-
-- Cineverse: sistema de gerenciamento de títulos desenvolvido em Python, utilizando arquivos CSV.
-- MobiLar: sistema corporativo para gerenciamento de processos, pedidos, estoque e produção.
-- Sistema de casos criminais: aplicação desenvolvida com HTML, CSS, PHP e MySQL para organização de informações de casos reais.
+- MobiLar: Sistema corporativo para gerenciamento de móveis planejados.
+- Cineverse: Sistema de gerenciamento de títulos desenvolvido em Python.
+- BigBurguer: Projeto de desenvolvimento web.
+- Sistema de Casos Criminais: Sistema de organização de informações utilizando PHP e MySQL.
 
 🎯 Objetivo
 
-Construir minha carreira na área de tecnologia, com interesse em Análise de Dados e Cibersegurança, buscando desenvolver conhecimentos e adquirir experiência profissional.
-
-
+Continuar desenvolvendo minhas habilidades técnicas, construir projetos e adquirir experiência profissional na área de tecnologia.
 
 ✨ Aprendendo, desenvolvendo e evoluindo todos os dias.
